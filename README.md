@@ -1,4 +1,4 @@
-# 📌 Achados e Perdidos (Lost and Found) - API REST
+# Achados e Perdidos (Lost and Found) - API REST
 
 Uma API REST, desenvolvida em **Java** com **Spring Boot**, dedicada a gerenciar o ciclo de vida de itens perdidos e encontrados. O projeto implementa autenticação segura via **JWT** e controle de acesso granular por perfis (USUARIO e ADMIN).
 
